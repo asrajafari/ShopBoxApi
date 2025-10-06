@@ -1,0 +1,6 @@
+﻿services:
+  shopboxapi:
+    image: shopboxapi
+    build:
+      context: .
+      dockerfile: ShopBoxApi/Dockerfile
